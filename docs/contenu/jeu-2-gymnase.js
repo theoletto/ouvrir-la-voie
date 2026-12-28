@@ -29,7 +29,7 @@ window.JEUX.gymnase = {
       cartes: [
         { texte: "Lucie : « Ses yeux sont ouverts, donc elle est consciente. »", bac: 1, explication: "Elle ne répond pas : c'est cela qui compte. Un sportif en arrêt cardiaque peut garder les yeux ouverts." },
         { texte: "Karim : « Elle ne répond pas. J'appelle le 15, haut-parleur activé ! »", bac: 0, explication: "Oui : elle ne répond pas, on appelle sans attendre. Le haut-parleur garde les mains libres." },
-        { texte: "Paul : « Elle halète, donc elle respire bien. »", bac: 1, explication: "Chez un sportif qui s'effondre et ne répond pas, un halètement peut annoncer un arrêt cardiaque." },
+        { texte: "Paul : « Elle halète, donc elle respire bien. »", bac: 1, explication: "Chez un sportif qui s'effondre et ne répond pas, un halètement peut être un signe d'arrêt cardiaque." },
         { texte: "L'arbitre : « Elle a convulsé. Laissons-la récupérer. »", bac: 1, explication: "De brèves secousses peuvent accompagner un arrêt cardiaque. Sans réponse et sans respiration normale, on commence." },
         { texte: "Une spectatrice : « Et si son cœur bat encore ? On va lui faire mal ! »", bac: 1, explication: "Le risque de blesser quelqu'un qui n'est pas en arrêt est faible. Attendre est plus dangereux." },
         { texte: "Karim : « On a un doute ? Alors on commence la réanimation. »", bac: 0, explication: "Exactement : au moindre doute, on commence." }

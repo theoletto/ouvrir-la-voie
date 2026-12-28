@@ -200,7 +200,7 @@ window.JEUX.soins = {
       "Organiser une réanimation à deux au lit d'un patient.",
       "Interpréter correctement « choc non conseillé ».",
       "Repérer et réduire les interruptions des compressions.",
-      "Savoir dans quels cas on peut arrêter une réanimation."
+      "Connaître les trois cas où l'on peut arrêter une réanimation (rappel à lire à l'étape 3, à vérifier à l'oral)."
     ],
     debriefing: [
       "Que signifie pour vous « Choc non conseillé » ? Qu'auriez-vous fait avant de jouer ?",

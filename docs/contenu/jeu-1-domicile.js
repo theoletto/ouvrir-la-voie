@@ -187,7 +187,8 @@ window.JEUX.domicile = {
       "Sécuriser les lieux avant d'approcher.",
       "Enchaîner : réponse, alerte sur haut-parleur, voies aériennes, respiration en 10 secondes au plus.",
       "Reconnaître des gasps et ne pas les confondre avec une respiration normale.",
-      "Placer ses mains, doser la profondeur, relâcher, tenir le rythme de 100 à 120 par minute."
+      "Placer ses mains, doser la profondeur, relâcher, tenir le rythme de 100 à 120 par minute.",
+      "Connaître le cycle 30 pour 2, et les compressions seules si l'on n'est pas formé."
     ],
     debriefing: [
       "Qu'est-ce qui, dans la respiration d'Henri, aurait pu vous rassurer à tort ?",
