@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Affiche | Ouvrir la voie</title>
+<style>
+@font-face{font-family:Overpass;src:url(app/overpass.woff2) format("woff2");font-weight:100 900}
+@page{size:A4;margin:0}*{box-sizing:border-box;margin:0}
+body{font-family:Overpass,sans-serif;color:#0f2a22;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.a4{width:210mm;height:297mm;margin:0 auto;display:grid;grid-template-rows:auto 1fr auto auto;overflow:hidden}
+.haut{background:#0b5d43;color:#fff;padding:13mm 14mm 9mm}
+h1{font-size:29mm;line-height:.88;font-weight:900;letter-spacing:-.03em}
+.haut p{font-size:5.8mm;font-weight:600;margin-top:5mm;line-height:1.25}
+.grand{display:grid;grid-template-columns:86mm 1fr;gap:9mm;align-items:center;padding:6mm 14mm}
+.grand img{width:86mm;display:block}.grand h2{font-size:12mm;line-height:1.05;font-weight:900}
+.grand p{font-size:5.4mm;line-height:1.35;margin-top:4mm}.grand .url{font-weight:800;font-size:4.6mm;overflow-wrap:anywhere}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;padding:0 14mm 7mm}
+.jeu{color:#fff;padding:4mm;border-radius:1.5mm}.jeu img{width:100%;display:block;background:#fff}
+.jeu h3{font-size:5.6mm;line-height:1.1;font-weight:800;margin-top:3mm;min-height:12.4mm}.jeu p{font-size:4.2mm;font-weight:600;margin-top:1mm}
+.bas{background:#ffd23f;padding:5mm 14mm 4mm;font-size:4.3mm;font-weight:600;line-height:1.35}
+@media screen{body{background:#c4cfcb}.a4{background:#fff}}
+</style></head><body><div class="a4">
+<div class="haut"><h1>Ouvrir la voie</h1><p>Un escape game à l'envers : ne sortez pas, faites entrer les secours.<br>Trois escape games pour réviser l'arrêt cardiaque de l'adulte.</p></div>
+<div class="grand"><img src="qr/accueil.png" alt="QR code de l'accueil"><div><h2>Scannez pour jouer</h2><p>Ouvrez l'appareil photo de votre téléphone et visez le carré. Touchez le lien qui apparaît.</p><p>Rien à installer, pas de compte.</p><p class="url">theoletto.github.io/ouvrir-la-voie</p></div></div>
+<div class="trois"><div class="jeu" style="background:#1f4e79"><img src="qr/domicile.png" alt="QR code du jeu Dimanche, troisième étage"><h3>Dimanche, troisième étage</h3><p>À la maison</p><p>Facile</p></div><div class="jeu" style="background:#7a4206"><img src="qr/gymnase.png" alt="QR code du jeu Le dernier match"><h3>Le dernier match</h3><p>Dans un lieu public</p><p>Moyen</p></div><div class="jeu" style="background:#54357a"><img src="qr/soins.png" alt="QR code du jeu Nuit au deuxième étage"><h3>Nuit au deuxième étage</h3><p>Dans un lieu de soins</p><p>Difficile</p></div></div>
+<div class="bas">Ce jeu est un outil de révision. Il ne remplace pas la formation pratique. On ne s'entraîne jamais sur une vraie personne : seulement sur un mannequin. Urgence réelle ? Appelez le 15 ou le 112.</div>
+</div></body></html>

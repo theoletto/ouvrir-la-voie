@@ -1,0 +1,5 @@
+# Ces éléments restent sur l'ordinateur et ne sont pas publiés
+.claude/
+contenus/
+SOURCES.md
+node_modules/
